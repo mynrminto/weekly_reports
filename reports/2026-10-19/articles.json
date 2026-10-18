@@ -1,0 +1,79 @@
+{
+ "date": "2026-10-19",
+ "search": {
+  "query": "(pediatric OR paediatric OR children OR childhood) AND (kidney disease OR nephrology OR nephrotic OR nephritis OR renal)",
+  "datetype": "edat",
+  "from": "2026/10/12",
+  "to": "2026/10/19",
+  "total_count": 165
+ },
+ "articles": [
+  {
+   "pmid": "42891897",
+   "title": "Safety and efficacy of prednisolone, mizoribine and lisinopril combination therapy for severe childhood IgA nephropathy.",
+   "journal": "Clin Exp Nephrol",
+   "date": "2026-10-17",
+   "doi": "10.1007/s10157-026-02972-0",
+   "type": "後ろ向きコホート(傾向スコアマッチング)",
+   "one_line": "重症小児IgA腎症で PSL+ミゾリビン+リシノプリル2年間レジメンは旧レジメンより早期の蛋白尿寛解と関連(15組)",
+   "take_home": [
+    "新レジメンは旧レジメンより早期の蛋白尿寛解と関連(寛解までの中央値1年 vs 4年)",
+    "ステロイド曝露が短く、ワルファリン関連腎症の懸念を避けられる可能性。再発率は同程度",
+    "新レジメン16例・マッチング15組の後ろ向き研究で、前向き検証が必要"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42891897/"
+  },
+  {
+   "pmid": "42889599",
+   "title": "Translating the 2024 ACR lupus nephritis guidelines to pediatric practice.",
+   "journal": "Front Pediatr",
+   "date": "2026-10-01",
+   "doi": "10.3389/fped.2026.1970903",
+   "type": "レビュー",
+   "one_line": "2024 ACR LNガイドラインを小児診療へどう読み替えるか(KDIGO 2024・EULAR 2025と対比)",
+   "take_home": [
+    "2024 ACRガイドラインは小児にも適用と明記するが、根拠の大半は成人由来",
+    "診断の流れや初期からの三剤併用など基本原則は移しやすく、ステロイド用量・長期曝露など数量的推奨は慎重に",
+    "ステロイド・生物学的製剤の長期安全性、成長・妊孕性、成人移行は未解決で小児専用試験が必要"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42889599/"
+  },
+  {
+   "pmid": "42867695",
+   "title": "Tailoring discharge planning after pediatric febrile urinary tract infection: a cohort study.",
+   "journal": "Eur J Pediatr",
+   "date": "2026-10-13",
+   "doi": "10.1007/s00431-026-07479-0",
+   "type": "後ろ向きコホート(全国・570例)",
+   "one_line": "熱性UTIで入院した生後2か月〜3歳570人で、再発に関連する因子を層別に解析",
+   "take_home": [
+    "年齢が高い・CAKUT既往・AKI・軽度〜中等度水腎症(APD 5-15mm)が再発性fUTIと関連",
+    "男児は包茎・非大腸菌感染、女児はAKIなど、性別とCAKUT有無で関連因子が異なり退院計画の個別化に有用な可能性",
+    "後ろ向きの関連研究で、介入による再発予防効果は未検証"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42867695/"
+  }
+ ],
+ "not_selected_this_week": [
+  {
+   "pmid": "42889637",
+   "reason": "小児CKDと高尿酸血症のナラティブレビュー。臨床データが乏しく次点"
+  },
+  {
+   "pmid": "42893258",
+   "reason": "SONG-Kids ワークショップの質的解析(保護者の生活参加)。臨床介入への示唆が限定的"
+  },
+  {
+   "pmid": "42886354",
+   "reason": "Pediatric Renal Nutrition Taskforce の社説"
+  },
+  {
+   "pmid": "42887651",
+   "reason": "両側Wilms腫瘍の腎温存手術。腫瘍外科領域"
+  },
+  {
+   "pmid": "42862591",
+   "reason": "小児AKI後の精密管理(JAMA Pediatr 論説/返信)"
+  }
+ ]
+}
