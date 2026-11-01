@@ -140,9 +140,14 @@ def synthesize_chunk(text: str, api_key: str, speech_config: dict,
             resp = requests.post(url, json=payload, headers=headers, timeout=120)
             if resp.status_code == 200:
                 data = resp.json()
-                part = data["candidates"][0]["content"]["parts"][0]
-                b64 = part["inlineData"]["data"]
-                return base64.b64decode(b64)
+                try:
+                    part = data["candidates"][0]["content"]["parts"][0]
+                    b64 = part["inlineData"]["data"]
+                    return base64.b64decode(b64)
+                except (KeyError, IndexError):
+                    # Occasionally the API returns a candidate without audio
+                    # (e.g. finishReason OTHER); treat as transient and retry.
+                    last_err = f"no audio in response: {str(data)[:200]}"
             # 429/5xx: back off and retry; other 4xx: fail fast with body.
             if resp.status_code in (429, 500, 503):
                 last_err = f"HTTP {resp.status_code}: {resp.text[:300]}"
